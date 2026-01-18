@@ -1,0 +1,6 @@
+Django
+djangorestframework
+django-cors-headers
+pillow
+python-dotenv
+google-genai
